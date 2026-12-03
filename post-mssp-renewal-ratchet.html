@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>New ACOs Figured Out Year One. Renewing ACOs Just Took a Step Back. | TRYNYTY</title>
+  <meta name="description" content="Thirteen years of MSSP data show the first year in the program has stopped costing Medicare money, while the first year of a new agreement has started pulling savings down. Here is the benchmark math." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .article-hero { padding: 140px 40px 60px; background: var(--navy-mid); border-bottom: 1px solid rgba(255,255,255,0.06); }
+    .article-hero-inner { max-width: 800px; margin: 0 auto; }
+    .article-meta { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; margin: 16px 0 0; font-size: 13px; color: var(--slate); }
+    .article-tag { display: inline-block; font-size: 10px; font-weight: 700; padding: 3px 10px; border-radius: 20px; margin-bottom: 16px; text-transform: uppercase; letter-spacing: 0.1em; background: rgba(32,178,170,0.12); color: var(--teal); border: 1px solid rgba(32,178,170,0.25); }
+    .article-body { max-width: 800px; margin: 60px auto; padding: 0 40px 80px; }
+    .article-body p { font-size: 1.05rem; color: var(--slate-light); font-weight: 300; line-height: 1.85; margin-bottom: 22px; }
+    .article-body h2 { font-family: var(--font-serif); font-size: 1.65rem; color: var(--white); margin: 48px 0 16px; padding-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .article-body h3 { font-family: var(--font-serif); font-size: 1.2rem; color: var(--teal); margin: 32px 0 12px; }
+    .article-body strong { color: var(--white); font-weight: 600; }
+    .article-body em { font-style: italic; color: var(--teal); font-family: var(--font-serif); }
+    .article-body blockquote { border-left: 3px solid var(--teal); padding: 16px 24px; margin: 28px 0; background: rgba(32,178,170,0.05); border-radius: 0 var(--radius) var(--radius) 0; }
+    .article-body blockquote p { font-size: 0.95rem; margin-bottom: 0; font-style: italic; }
+    .article-body a { color: var(--teal); text-decoration: underline; }
+    .part-label { display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--teal); background: rgba(32,178,170,0.1); border: 1px solid rgba(32,178,170,0.2); padding: 4px 12px; border-radius: 20px; margin-bottom: 8px; }
+    .stat-callout { display: grid; grid-template-columns: repeat(3,1fr); gap: 16px; margin: 32px 0; }
+    .stat-callout-item { background: var(--navy-mid); border: 1px solid rgba(255,255,255,0.08); border-radius: var(--radius); padding: 20px; text-align: center; }
+    .stat-callout-num { font-family: var(--font-serif); font-size: 1.8rem; color: var(--teal); line-height: 1; margin-bottom: 6px; }
+    .stat-callout-label { font-size: 12px; color: var(--slate); line-height: 1.4; }
+    .data-table { width: 100%; border-collapse: collapse; margin: 24px 0; font-size: 13px; }
+    .data-table th { background: var(--navy-mid); padding: 10px 14px; text-align: left; font-weight: 600; color: var(--slate-light); font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; border-bottom: 1px solid rgba(255,255,255,0.1); }
+    .data-table td { padding: 10px 14px; color: var(--slate-light); border-bottom: 1px solid rgba(255,255,255,0.05); vertical-align: top; }
+    .data-table tr:hover td { background: rgba(255,255,255,0.02); }
+    .data-table .highlight { color: var(--teal); font-weight: 600; }
+    .callout-box { background: rgba(32,178,170,0.06); border: 1px solid rgba(32,178,170,0.2); border-radius: var(--radius); padding: 24px 28px; margin: 32px 0; }
+    .callout-box h4 { font-family: var(--font-serif); font-size: 1.1rem; color: var(--white); margin-bottom: 12px; }
+    .callout-box p { font-size: 0.95rem; margin-bottom: 0; }
+    .lead-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 16px; margin: 28px 0; }
+    .lead-item { background: var(--navy-mid); border: 1px solid rgba(255,255,255,0.07); border-radius: var(--radius); padding: 20px 22px; }
+    .lead-label { font-size: 11px; font-weight: 700; color: var(--teal); letter-spacing: 0.1em; margin-bottom: 8px; text-transform: uppercase; }
+    .lead-title { font-weight: 600; color: var(--white); margin-bottom: 6px; font-size: 14px; }
+    .lead-body { font-size: 13px; color: var(--slate-light); line-height: 1.6; }
+    .author-card { max-width: 800px; margin: 0 auto; padding: 32px 40px; background: var(--navy-mid); border-top: 1px solid rgba(255,255,255,0.06); border-bottom: 1px solid rgba(255,255,255,0.06); }
+    .author-card-inner { display: flex; gap: 20px; align-items: center; }
+    .author-name { font-weight: 600; color: var(--white); margin-bottom: 4px; }
+    .author-bio { font-size: 13px; color: var(--slate-light); }
+    .article-nav { display: flex; justify-content: space-between; align-items: center; max-width: 800px; margin: 0 auto; padding: 32px 40px 80px; flex-wrap: wrap; gap: 12px; }
+    .article-figure { margin: 32px 0 8px; }
+    .article-figure img { width: 100%; border-radius: var(--radius); border: 1px solid rgba(255,255,255,0.08); background: #fff; }
+    .article-figure figcaption { font-size: 0.85rem; color: var(--slate); line-height: 1.6; margin-top: 10px; }
+    .article-figure figcaption .src { display: block; font-size: 0.78rem; margin-top: 4px; }
+    .article-body ul, .article-body ol { margin: 0 0 22px 22px; color: var(--slate-light); font-weight: 300; line-height: 1.8; font-size: 1.02rem; }
+    .article-body li { margin-bottom: 10px; }
+    .method-box p { font-size: 0.88rem !important; }
+    @media (max-width: 768px) {
+      .article-hero { padding: 120px 20px 40px; }
+      .article-body { padding: 0 20px 60px; }
+      .article-nav { padding: 24px 20px 60px; }
+      .author-card { padding: 24px 20px; }
+      .stat-callout { grid-template-columns: 1fr; }
+      .lead-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GZG2KKV4BG"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-GZG2KKV4BG', {
+      linker: {
+        domains: ['mssppuf.trynytyhealth.com', 'reachpuf.trynytyhealth.com']
+      }
+    });
+  </script>
+  <!-- Vercel Analytics -->
+  <script defer src="/_vercel/insights/script.js"></script>
+  <meta property="og:title" content="New ACOs Figured Out Year One. Renewing ACOs Just Took a Step Back. | TRYNYTY" />
+  <meta property="og:description" content="Thirteen years of MSSP data show the first year in the program has stopped costing Medicare money, while the first year of a new agreement has started pulling savings down. Here is the benchmark math." />
+  <meta property="og:url" content="https://www.trynytyhealth.com/post-mssp-renewal-ratchet" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="TRYNYTY health:enablement" />
+  <meta property="og:image" content="https://www.trynytyhealth.com/post-mssp-renewal-og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="628" />
+  <meta name="twitter:card" content="summary_large_image" />
+</head>
+<body>
+
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">
+      <img src="logo.png" alt="TRYNYTY" class="logo-mark-img" />
+      <span class="logo-text">TRYNYTY <span class="logo-sub">health:enablement</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="tools.html" class="nav-link">Tools</a>
+      <a href="blog.html" class="nav-link active">Insights</a>
+            <a href="about.html" class="nav-link">About</a>
+      <a href="contact.html" class="nav-link nav-cta">Get in Touch</a>
+    </div>
+    <button class="nav-hamburger" aria-label="Menu">&#9776;</button>
+  </nav>
+
+  <div class="article-hero">
+    <div class="article-hero-inner">
+      <span class="article-tag">MSSP &amp; ACOs</span>
+      <h1 style="font-family: var(--font-serif); font-size: clamp(1.8rem, 4vw, 3rem); line-height: 1.15; color: var(--white);">New ACOs Figured Out Year One. Renewing ACOs Just Took a Step Back.</h1>
+      <p style="font-size: 1.15rem; color: var(--slate-light); margin-top: 14px; font-weight: 300;">Thirteen years of MSSP data show why.</p>
+      <div class="article-meta">
+        <span>By <strong style="color:var(--white)">Andrew Smithson</strong> | TRYNYTY health:enablement</span>
+        <span>·</span>
+        <span>December 2026</span>
+        <span>·</span>
+        <span>9 min read</span>
+      </div>
+    </div>
+  </div>
+
+  <div style="background: var(--navy-mid); border-bottom: 1px solid rgba(255,255,255,0.06); padding: 12px 40px;">
+    <div style="max-width: 800px; margin: 0 auto; display: flex; gap: 6px; flex-wrap: wrap; align-items: center;">
+      <span style="font-size: 11px; color: var(--slate); text-transform: uppercase; letter-spacing: 0.1em; margin-right: 8px;">Jump to:</span>
+      <a href="#part1" style="font-size: 12px; color: var(--teal); padding: 4px 10px; border: 1px solid rgba(32,178,170,0.25); border-radius: 20px; white-space: nowrap; text-decoration: none;">Year One</a> <a href="#part2" style="font-size: 12px; color: var(--teal); padding: 4px 10px; border: 1px solid rgba(32,178,170,0.25); border-radius: 20px; white-space: nowrap; text-decoration: none;">Renewal Year</a> <a href="#part3" style="font-size: 12px; color: var(--teal); padding: 4px 10px; border: 1px solid rgba(32,178,170,0.25); border-radius: 20px; white-space: nowrap; text-decoration: none;">The Ratchet</a> <a href="#part4" style="font-size: 12px; color: var(--teal); padding: 4px 10px; border: 1px solid rgba(32,178,170,0.25); border-radius: 20px; white-space: nowrap; text-decoration: none;">Is It New?</a> <a href="#part5" style="font-size: 12px; color: var(--teal); padding: 4px 10px; border: 1px solid rgba(32,178,170,0.25); border-radius: 20px; white-space: nowrap; text-decoration: none;">If You Are Renewing</a>
+    </div>
+  </div>
+
+  <div class="article-body">
+
+    <p>CMS reported record PY 2025 Shared Savings Program results on November 17: 80% of ACOs earned savings, and the program saved Medicare $2.5 billion. Our own math puts the program savings rate flat at 4.73%. Good news, but single-year numbers hide most of the story.</p>
+
+    <p>So we stitched every CMS public use file from PY 2013 through PY 2025 into one view and followed ACOs across years. Two things show up that no single year can show. The first year in the program has stopped costing Medicare money. And the first year of a <em>new agreement</em> has started pulling savings down.</p>
+
+    <h2 id="part1"><span class="part-label">Part One</span><br/>The first year used to be a loss. It isn't anymore.</h2>
+
+    <p>Of the 747 ACOs that joined the Shared Savings Program from 2013 through 2018, 21% earned savings in their first year, and Medicare's net on those first years was <strong>-$307M</strong>. Of the 345 that joined from 2019 through 2025, 62% did, and Medicare's net was <strong>+$784M</strong>.</p>
+
+    <p>Per person-year, Medicare's net on a first-year ACO went from -$27 (classes of 2013 to 2018) to +$148 (classes of 2019 to 2025). Before 2019, about half of first-year ACOs spent more than their benchmark; since 2019, 17% have. In PY 2025, 79% of first-year ACOs earned savings (42 of 53), the same share as ACOs in their ninth year or later (79%).</p>
+
+    <div class="stat-callout">
+      <div class="stat-callout-item"><div class="stat-callout-num">21% to 62%</div><div class="stat-callout-label">First-year ACOs earning savings, classes of 2013 to 2018 vs 2019 to 2025</div></div>
+      <div class="stat-callout-item"><div class="stat-callout-num">-$27 to +$148</div><div class="stat-callout-label">Medicare's net per person-year on a first-year ACO</div></div>
+      <div class="stat-callout-item"><div class="stat-callout-num">79%</div><div class="stat-callout-label">First-year ACOs earning savings in PY 2025, the same share as ninth-year-plus ACOs</div></div>
+    </div>
+
+    <figure class="article-figure">
+      <img src="post-mssp-renewal-1.png" alt="Cohort Explorer filtered to PY 2025 ACOs in their ninth year or later: 159 ACOs, 78.6% earning savings" loading="lazy" />
+      <figcaption>PY 2025 ACOs in their ninth year or later: 159 ACOs, 78.6% earning savings. The first-year count (42 of 53, 79.2%) is the 2025 row of the Cohort Explorer&#8217;s Class of (by entry year) view.<span class="src">Source: MSSP ACO Explorer, Cohort Explorer</span></figcaption>
+    </figure>
+
+    <figure class="article-figure">
+      <img src="post-mssp-renewal-2.png" alt="Program-wide earned savings, net savings to Medicare, and total savings against benchmark by year, 2013 to 2025" loading="lazy" />
+      <figcaption>Program-wide earned savings, net to Medicare, and total savings vs. benchmark, by year. Net to Medicare was negative or near zero through 2016. This chart covers all ACOs, not first-year ACOs only.<span class="src">Source: MSSP ACO Explorer, Program Overview</span></figcaption>
+    </figure>
+
+    <figure class="article-figure">
+      <img src="post-mssp-renewal-3.png" alt="Share of each entry class earning savings by year in the program" loading="lazy" />
+      <figcaption>Share of each entry class earning savings, by year in the program. The 2013 to 2018 classes started at 18% to 24% earning; the 2019 to 2025 classes started at 41% to 79%.<span class="src">Source: MSSP ACO Explorer, Cohort Explorer, Class of (by entry year)</span></figcaption>
+    </figure>
+
+    <p>Two caveats. First, the floor rose, not the ceiling: newcomers still trail continuing ACOs on savings rate, 2.55% vs 4.95% in PY 2025. Second, the turn coincides with Pathways to Success in 2019, but who joins changed too, and the public data can't separate a rule effect from a change in the applicants.</p>
+
+    <h2 id="part2"><span class="part-label">Part Two</span><br/>The renewal year is where the money moved</h2>
+
+    <p>If newcomers are doing better, are veterans doing worse? Not as a group. The 419 ACOs present in both PY 2024 and PY 2025 grew savings by $839M. The split is by where an ACO sits in its agreement period.</p>
+
+    <p>In PY 2025, the 172 continuing ACOs that started a new agreement saw savings fall <strong>$320M</strong> (5.31% to 4.27% of benchmark), while the 247 mid-agreement ACOs gained <strong>$1.16B</strong>. The mid-agreement group's rate went from 4.53% to 5.38%.</p>
+
+    <p>One point of context: the renewers' earned shared savings were roughly flat ($1.62B to $1.61B), so in PY 2025 most of the drop landed on Medicare's side of the ledger, not on ACO payments.</p>
+
+    <p>For the renewers, benchmark per person-year grew 3.32% while spending grew 4.45%. For mid-agreement ACOs, the benchmark grew 5.94%. The gap is on the benchmark side, and it holds however you weight it. We are not saying renewers managed spending any better or worse. That comparison flips depending on the weighting.</p>
+
+    <figure class="article-figure">
+      <img src="post-mssp-renewal-4.png" alt="Whole-program savings bridge from PY 2024 to PY 2025, $6.61B to $7.42B" loading="lazy" />
+      <figcaption>Whole-program bridge, $6.61B to $7.42B. Read the two benchmark bars together: the &quot;benchmark resets and changes&quot; bar and the -$951.7M &quot;annual update&quot; bar net to +$5.98B, against -$5.58B from the spending steps combined.<span class="src">Source: MSSP ACO Explorer, Savings Bridge</span></figcaption>
+    </figure>
+
+    <figure class="article-figure">
+      <img src="post-mssp-renewal-5.png" alt="Who was in the PY 2024 and PY 2025 results: 419 continuing ACOs, 172 of which started a new agreement" loading="lazy" />
+      <figcaption>419 continuing ACOs, 172 of which started a new agreement. A reset happens when an ACO starts a new agreement and its benchmark is rebased to recent spending.<span class="src">Source: MSSP ACO Explorer, Savings Bridge</span></figcaption>
+    </figure>
+
+    <h2 id="part3"><span class="part-label">Part Three</span><br/>The mechanism: the rebasing ratchet, in the CMS fields</h2>
+
+    <p>The public file shows this directly. It carries each ACO's historical benchmark, the adjustment that was applied (prior savings, regional or population), and the updated benchmark. That's enough to see the reset and the adjustments. It isn't enough to split the annual update into trend, ACPT and risk adjustment.</p>
+
+    <p>Here's the arithmetic:</p>
+    <ul>
+      <li><strong>The cushion.</strong> When their benchmarks were rebased, the renewing ACOs' new historical benchmark, before adjustments, landed within 0.4% of what they had actually spent in 2024. The year before, their benchmark had been 5.6% above their spending.</li>
+      <li><strong>The reset.</strong> Rebasing took about $2.63B out of those ACOs' benchmarks.</li>
+      <li><strong>The give-back.</strong> The prior-savings, regional and population adjustments put back about $1.45B. All in, the renewers kept 58% of their cushion.</li>
+      <li><strong>The rest.</strong> The annual update and risk adjustment added about $3.19B, and higher spending took about $2.45B back. Net: -$319.7M.</li>
+    </ul>
+
+    <p>The prior savings adjustment works as designed. 153 renewers were eligible for it, and it applied for 60 of them (the rest got a larger regional adjustment). For the 60 renewing ACOs whose prior-savings adjustment applied, the savings rate fell from 6.04% to 4.19%. They kept about half their cushion, which is what the rule's 50% scaling factor implies. CMS has raised that factor to 75% for agreements that start in 2027 (CY 2027 Physician Fee Schedule final rule). The 2025 renewers keep the 50% factor for their whole agreement.</p>
+
+    <p>CMS isn't hiding the issue. When it created the adjustment, CMS said it would "limit the negative ratchet effects of benchmark rebasing." In the CY 2027 rule finalized in November, it describes its changes as "mitigating selection issues and benchmark rebasing concerns."</p>
+
+    <p>What we don't see: the accountable care prospective trend (ACPT), finalized in the CY 2023 Physician Fee Schedule rule, and the risk-score caps don't show up as what separates renewers from everyone else. ACOs on the three-way blend, renewers included, got a larger implied update than ACOs on the older two-way blend, not a smaller one, and few ACOs were near the risk cap.</p>
+
+    <h2 id="part4"><span class="part-label">Part Four</span><br/>Is the dip new?</h2>
+
+    <p>This is where the stitched view earns its keep. You can't answer the question from one year's file. You need the prior benchmark next to the new one, the agreement start dates, and every earlier renewal wave lined up the same way.</p>
+
+    <p>Yes. Renewers in 2022 and 2024 still improved in their first year, though the 2024 group lagged everyone else by 0.61 points. 2025 is the first renewal wave since at least 2019 whose savings rate actually fell.</p>
+
+    <p>The difference is degree. The 2025 wave went in with the biggest cushion (5.6%, vs 2.8% for 2022 and 3.8% for 2024) and kept the smallest share of it (58%, vs 71% and 61%). Earlier waves rebuilt over their agreements. That's suggestive, not proof: some ACOs left along the way, and the rules have changed since.</p>
+
+    <h2 id="part5"><span class="part-label">Part Five</span><br/>If your renewal is coming up</h2>
+
+    <ol>
+      <li><strong>Read year one as a benchmark event first.</strong> Year one of a new agreement is mostly a benchmark reset. Check how much the reset took before you treat the result as a verdict on care management.</li>
+      <li><strong>Do the cushion math before you sign.</strong> Divide your latest benchmark by your spending. That gap is roughly what rebasing takes back. Then model which adjustment you'll get: prior savings (50% now, 75% for 2027 starts, capped at 5% of national per capita spending) or regional, whichever is higher.</li>
+      <li><strong>Bigger past savings, bigger reset.</strong> In 2025, the renewers replacing 2019 agreements had the largest cushions and the widest gaps.</li>
+      <li><strong>Don't blame the wrong rule.</strong> The public data don't point to ACPT or the risk caps for PY 2025.</li>
+    </ol>
+
+    <div class="callout-box">
+      <h4>Where to check it in the <a href="https://mssppuf.trynytyhealth.com" target="_blank" class="explorer-launch" data-explorer="mssp">MSSP ACO Explorer</a></h4>
+      <ul style="margin-bottom:0;">
+        <li><strong>Savings Bridge:</strong> enter your ACO, set "PY 2024 to PY 2025," and read "Benchmark reset (new agreement)" (or "Historical benchmark change" if you didn't renew) next to "Benchmark annual update."</li>
+        <li><strong>Cohort Explorer, Class of (by entry year):</strong> every entry class's first-year earning share, savings rate and net per person-year, with a line chart by year in the program.</li>
+        <li><strong>Cohort Explorer:</strong> PY 2025, Agreement Type "Renewal," to compare peers. Note that "Renewal" means any second-or-later agreement.</li>
+        <li><strong>ACO Deep Dive:</strong> "Savings Rate Over Time" shows your own build-and-reset pattern across agreements.</li>
+        <li><strong>Program Overview:</strong> the 13-year arc.</li>
+      </ul>
+    </div>
+
+    <p>Explore every ACO's results: <a href="https://mssppuf.trynytyhealth.com" target="_blank" class="explorer-launch" data-explorer="mssp">mssppuf.trynytyhealth.com</a></p>
+
+    <div class="callout-box method-box">
+      <h4>Sources and methodology</h4>
+      <p>CMS Shared Savings Program Performance Year Financial and Quality Results public use files, PY 2013 to PY 2025 (PY 2024 revised file of July 2026; PY 2025 results reported November 17, 2026, public use file posted December 2, 2026). Savings = total benchmark minus total expenditures. Per capita figures use assigned-beneficiary person-years. Program headline totals follow CMS's published basis; ACO-level and group earned-savings sums use the FLEX field for PC Flex ACOs, which adds about $7M in PY 2025. Entry-class totals in Part One are actual-period dollars as CMS reports them; the explorer's Class of table annualizes the 2013 and 2019 partial periods, so its 2019 to 2025 classes total about +$857M rather than +$784M. "Renewers" are continuing ACOs whose current agreement started in 2025. The benchmark decomposition uses the PUF historical benchmark, applied adjustment and updated benchmark fields at fixed PY 2025 person-years, so its dollar steps are approximate and reconcile within $0.3M. Renewal-wave comparisons cover 2019 to 2025 and include ACOs that later left. Rules: 42 CFR part 425; CY 2023 Physician Fee Schedule final rule (ACPT); CY 2027 Physician Fee Schedule final rule (CMS-1848-F, published November 9, 2026). Group figures are TRYNYTY analysis of the CMS files. Nothing here is causal beyond the published benchmark arithmetic.</p>
+    </div>
+
+  </div>
+
+  <div class="author-card">
+    <div class="author-card-inner">
+      <img src="headshot.jpg" alt="Andrew Smithson" style="width:56px;height:56px;border-radius:50%;object-fit:cover;border:2px solid rgba(32,178,170,0.3);flex-shrink:0;" />
+      <div>
+        <div class="author-name">Andrew Smithson</div>
+        <div class="author-bio">Co-Founder, TRYNYTY health:enablement. 15+ years in value-based care strategy, financial analytics, and managed care consulting across health plans, health systems, ACOs, and IPAs.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="article-nav">
+    <a href="blog.html" class="btn btn-ghost">← Back to Insights</a>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;">
+      <a href="https://mssppuf.trynytyhealth.com" target="_blank" class="btn btn-ghost explorer-launch" data-explorer="mssp">Explore the Data →</a>
+      <a href="contact.html" class="btn btn-primary">Discuss with Our Team →</a>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <img src="logo.png" alt="TRYNYTY" class="logo-mark-img" />
+            <span class="logo-text">TRYNYTY <span class="logo-sub">health:enablement</span></span>
+          </div>
+          <div class="footer-tagline">Simplify Care, Create Value.</div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <div class="footer-col-title">Company</div>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="privacy.html">Privacy</a>
+          </div>
+          <div class="footer-col">
+            <div class="footer-col-title">Tools</div>
+            <a href="https://mssppuf.trynytyhealth.com" target="_blank" class="explorer-launch" data-explorer="mssp">MSSP ACO Explorer</a>
+            <a href="https://reachpuf.trynytyhealth.com" target="_blank" class="explorer-launch" data-explorer="reach">ACO REACH Explorer</a>
+            <a href="/ma-quality" class="explorer-launch" data-explorer="ma-quality">MA Quality Dashboard</a>
+            <a href="https://maenroll.trynytyhealth.com" target="_blank" class="explorer-launch" data-explorer="ma-enrollment">MA Enrollment Explorer</a>
+            <a href="https://hospitals.trynytyhealth.com" target="_blank" class="explorer-launch" data-explorer="hospitals">Hospital Financial Explorer</a>
+            <a href="https://physicians.trynytyhealth.com" target="_blank" class="explorer-launch" data-explorer="physicians">Physician &amp; Practice Explorer</a>
+            <a href="tools.html">All Tools</a>
+            <a href="pricing.html">Pricing</a>
+            <a href="blog.html">Insights</a>
+          </div>
+          <div class="footer-col">
+            <div class="footer-col-title">Contact</div>
+            <a href="mailto:Andrew@trynytyhealth.com">Andrew@trynytyhealth.com</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>© 2026 TRYNYTY health:enablement. All rights reserved.</div>
+        <div>Chicago, IL</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="nav.js"></script>
+</body>
+</html>
