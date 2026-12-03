@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>New ACOs Figured Out Year One. Renewing ACOs Just Took a Step Back. | TRYNYTY</title>
-  <meta name="description" content="Thirteen years of MSSP data show the first year in the program has stopped costing Medicare money, while the first year of a new agreement has started pulling savings down. Here is the benchmark math." />
+  <title>A New Agreement Resets the Benchmark. That&#8217;s Where PY 2025&#8217;s Savings Moved. | TRYNYTY</title>
+  <meta name="description" content="108 of 172 renewing ACOs (63%) saw their savings rate fall in PY 2025, against 36% of mid-agreement ACOs. Renewers saw $320M less in program savings, mostly in a handful of large ACOs. Here is the reset math." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap" rel="stylesheet" />
@@ -48,6 +48,7 @@
     .article-nav { display: flex; justify-content: space-between; align-items: center; max-width: 800px; margin: 0 auto; padding: 32px 40px 80px; flex-wrap: wrap; gap: 12px; }
     .article-figure { margin: 32px 0 8px; }
     .article-figure img { width: 100%; border-radius: var(--radius); border: 1px solid rgba(255,255,255,0.08); background: #fff; }
+    .article-figure--narrow img { max-width: 520px; margin: 0 auto; display: block; }
     .article-figure figcaption { font-size: 0.85rem; color: var(--slate); line-height: 1.6; margin-top: 10px; }
     .article-figure figcaption .src { display: block; font-size: 0.78rem; margin-top: 4px; }
     .article-body ul, .article-body ol { margin: 0 0 22px 22px; color: var(--slate-light); font-weight: 300; line-height: 1.8; font-size: 1.02rem; }
@@ -59,6 +60,9 @@
       .article-nav { padding: 24px 20px 60px; }
       .author-card { padding: 24px 20px; }
       .stat-callout { grid-template-columns: 1fr; }
+      .article-figure { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+      .article-figure img { min-width: 640px; }
+      .article-figure--narrow img { min-width: 0; }
       .lead-grid { grid-template-columns: 1fr; }
     }
   </style>
@@ -76,12 +80,12 @@
   </script>
   <!-- Vercel Analytics -->
   <script defer src="/_vercel/insights/script.js"></script>
-  <meta property="og:title" content="New ACOs Figured Out Year One. Renewing ACOs Just Took a Step Back. | TRYNYTY" />
-  <meta property="og:description" content="Thirteen years of MSSP data show the first year in the program has stopped costing Medicare money, while the first year of a new agreement has started pulling savings down. Here is the benchmark math." />
+  <meta property="og:title" content="A New Agreement Resets the Benchmark. That&#8217;s Where PY 2025&#8217;s Savings Moved. | TRYNYTY" />
+  <meta property="og:description" content="108 of 172 renewing ACOs (63%) saw their savings rate fall in PY 2025, against 36% of mid-agreement ACOs. Renewers saw $320M less in program savings, mostly in a handful of large ACOs. Here is the reset math." />
   <meta property="og:url" content="https://www.trynytyhealth.com/post-mssp-renewal-ratchet" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="TRYNYTY health:enablement" />
-  <meta property="og:image" content="https://www.trynytyhealth.com/post-mssp-renewal-og.png" />
+  <meta property="og:image" content="https://www.trynytyhealth.com/post-mssp-renewal-og2.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="628" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -106,14 +110,14 @@
   <div class="article-hero">
     <div class="article-hero-inner">
       <span class="article-tag">MSSP &amp; ACOs</span>
-      <h1 style="font-family: var(--font-serif); font-size: clamp(1.8rem, 4vw, 3rem); line-height: 1.15; color: var(--white);">New ACOs Figured Out Year One. Renewing ACOs Just Took a Step Back.</h1>
-      <p style="font-size: 1.15rem; color: var(--slate-light); margin-top: 14px; font-weight: 300;">Thirteen years of MSSP data show why.</p>
+      <h1 style="font-family: var(--font-serif); font-size: clamp(1.8rem, 4vw, 3rem); line-height: 1.15; color: var(--white);">A New Agreement Resets the Benchmark. That&#8217;s Where PY 2025&#8217;s Savings Moved.</h1>
+      <p style="font-size: 1.15rem; color: var(--slate-light); margin-top: 14px; font-weight: 300;">In PY 2025, 108 of the 172 ACOs that started a new agreement (63%) saw their savings rate fall, against 36% of mid-agreement ACOs. Renewers saw $320M less in program savings, most of it in a handful of large ACOs, while mid-agreement ACOs gained $1.16B. Here is the reset math, and what to check before your own renewal.</p>
       <div class="article-meta">
         <span>By <strong style="color:var(--white)">Andrew Smithson</strong> | TRYNYTY health:enablement</span>
         <span>·</span>
         <span>December 2026</span>
         <span>·</span>
-        <span>9 min read</span>
+        <span>8 min read</span>
       </div>
     </div>
   </div>
@@ -127,9 +131,11 @@
 
   <div class="article-body">
 
-    <p>CMS reported record PY 2025 Shared Savings Program results on November 17: 80% of ACOs earned savings, and the program saved Medicare $2.5 billion. Our own math puts the program savings rate flat at 4.73%. Good news, but single-year numbers hide most of the story.</p>
+    <p>CMS reported record PY 2025 Shared Savings Program results on November 17: 80% of ACOs earned savings, and the program saved Medicare $2.5 billion. The single-year total hides where the money moved.</p>
 
-    <p>So we stitched every CMS public use file from PY 2013 through PY 2025 into one view and followed ACOs across years. Two things show up that no single year can show. The first year in the program has stopped costing Medicare money. And the first year of a <em>new agreement</em> has started pulling savings down.</p>
+    <p>The 172 ACOs that started a new agreement in PY 2025 saw their savings rate fall from 5.31% to 4.27% of benchmark, and 108 of them (63%) saw their own rate drop, against 36% of the 247 mid-agreement ACOs. In dollars, renewers saw $320M less in program savings, most of it in a handful of large ACOs, while mid-agreement ACOs gained $1.16B. Their earned shared savings were roughly flat. The gap is on the benchmark side: for the renewers, the benchmark grew 3.32% while spending grew 4.45%.</p>
+
+    <p>That split only shows up if you follow the same ACOs across years. We stitched every CMS public use file from PY 2013 through PY 2025 in the <a href="https://mssppuf.trynytyhealth.com" target="_blank" class="explorer-launch" data-explorer="mssp">MSSP ACO Explorer</a> to do that. A second finding comes with it: the first year in the program has stopped costing Medicare money.</p>
 
     <h2 id="part1"><span class="part-label">Part One</span><br/>The first year used to be a loss. It isn't anymore.</h2>
 
@@ -144,18 +150,18 @@
     </div>
 
     <figure class="article-figure">
-      <img src="post-mssp-renewal-1.png" alt="Cohort Explorer filtered to PY 2025 ACOs in their ninth year or later: 159 ACOs, 78.6% earning savings" loading="lazy" />
-      <figcaption>PY 2025 ACOs in their ninth year or later: 159 ACOs, 78.6% earning savings. The first-year count (42 of 53, 79.2%) is the 2025 row of the Cohort Explorer&#8217;s Class of (by entry year) view.<span class="src">Source: MSSP ACO Explorer, Cohort Explorer</span></figcaption>
+      <img src="post-mssp-renewal-1.png" alt="Class of table, PY 2013 to 2025: the 2025 row shows 53 first-year ACOs, 79.2% earning savings in year one" loading="lazy" />
+      <figcaption>In PY 2025, 42 of 53 first-year ACOs earned savings (79.2%). Year-one earning was 18% to 24% for the 2013 to 2018 classes, and 41% to 79% for the 2019 to 2025 classes.<span class="src">Source: MSSP ACO Explorer: Cohort Explorer, Class of (by entry year)</span></figcaption>
     </figure>
 
     <figure class="article-figure">
       <img src="post-mssp-renewal-2.png" alt="Program-wide earned savings, net savings to Medicare, and total savings against benchmark by year, 2013 to 2025" loading="lazy" />
-      <figcaption>Program-wide earned savings, net to Medicare, and total savings vs. benchmark, by year. Net to Medicare was negative or near zero through 2016. This chart covers all ACOs, not first-year ACOs only.<span class="src">Source: MSSP ACO Explorer, Program Overview</span></figcaption>
+      <figcaption>Program-wide earned savings, net to Medicare, and total savings vs. benchmark, by year. Net to Medicare was negative or near zero through 2016. This chart covers all ACOs, not first-year ACOs only.<span class="src">Source: MSSP ACO Explorer: Program Overview</span></figcaption>
     </figure>
 
     <figure class="article-figure">
       <img src="post-mssp-renewal-3.png" alt="Share of each entry class earning savings by year in the program" loading="lazy" />
-      <figcaption>Share of each entry class earning savings, by year in the program. The 2013 to 2018 classes started at 18% to 24% earning; the 2019 to 2025 classes started at 41% to 79%.<span class="src">Source: MSSP ACO Explorer, Cohort Explorer, Class of (by entry year)</span></figcaption>
+      <figcaption>Share of each entry class earning savings, by year in the program. The 2013 to 2018 classes started at 18% to 24% earning; the 2019 to 2025 classes started at 41% to 79%.<span class="src">Source: MSSP ACO Explorer: Cohort Explorer, Class of (by entry year)</span></figcaption>
     </figure>
 
     <p>Two caveats. First, the floor rose, not the ceiling: newcomers still trail continuing ACOs on savings rate, 2.55% vs 4.95% in PY 2025. Second, the turn coincides with Pathways to Success in 2019, but who joins changed too, and the public data can't separate a rule effect from a change in the applicants.</p>
@@ -164,20 +170,34 @@
 
     <p>If newcomers are doing better, are veterans doing worse? Not as a group. The 419 ACOs present in both PY 2024 and PY 2025 grew savings by $839M. The split is by where an ACO sits in its agreement period.</p>
 
-    <p>In PY 2025, the 172 continuing ACOs that started a new agreement saw savings fall <strong>$320M</strong> (5.31% to 4.27% of benchmark), while the 247 mid-agreement ACOs gained <strong>$1.16B</strong>. The mid-agreement group's rate went from 4.53% to 5.38%.</p>
+    <p>In PY 2025, the 172 continuing ACOs that started a new agreement saw their savings rate fall from 5.31% to 4.27% of benchmark, and 108 of them (63%) saw their own rate drop. Among the 247 mid-agreement ACOs, 36% did, and the group's rate rose from 4.53% to 5.38%. In dollars, renewers saw <strong>$320M less</strong> in program savings while mid-agreement ACOs gained <strong>$1.16B</strong>. A handful of large renewers account for most of that dollar drop (the five largest decliners, -$225.8M), so the rate is the better measure.</p>
 
-    <p>One point of context: the renewers' earned shared savings were roughly flat ($1.62B to $1.61B), so in PY 2025 most of the drop landed on Medicare's side of the ledger, not on ACO payments.</p>
+    <div class="stat-callout">
+      <div class="stat-callout-item"><div class="stat-callout-num">5.31% to 4.27%</div><div class="stat-callout-label">Savings rate for the 172 ACOs that started a new agreement</div></div>
+      <div class="stat-callout-item"><div class="stat-callout-num">$320M less</div><div class="stat-callout-label">Program savings for those renewers; earned shared savings were roughly flat</div></div>
+      <div class="stat-callout-item"><div class="stat-callout-num">+$1.16B</div><div class="stat-callout-label">Mid-agreement ACOs, whose rate went from 4.53% to 5.38%</div></div>
+    </div>
+
+    <p>To see the reset on your own ACO, open the <a href="https://mssppuf.trynytyhealth.com/#bridge" target="_blank" class="explorer-launch" data-explorer="mssp">MSSP ACO Explorer</a>, go to Savings Bridge, and set PY 2024 to PY 2025.</p>
+
+    <p>The renewers' earned shared savings were roughly flat in total ($1.62B to $1.61B) but fell 6% per person-year ($433 to $407), because their enrollment grew. Part of what held payments up: 45 more renewers chose the ENHANCED track, which has the highest sharing rate (65 to 110). So most of the drop landed on Medicare's side. Medicare's net from these ACOs fell from $1.09B to $0.77B, or $291 to $195 per person-year.</p>
+
+    <p>For scale: the renewers' PY 2025 benchmark was $55.7B, more than a third of the program total. A 1.9-point gap on that benchmark is roughly $1B of savings that didn't show up, against $7.42B in program savings. That's arithmetic, not an estimate of what would have happened without the reset.</p>
 
     <p>For the renewers, benchmark per person-year grew 3.32% while spending grew 4.45%. For mid-agreement ACOs, the benchmark grew 5.94%. The gap is on the benchmark side, and it holds however you weight it. We are not saying renewers managed spending any better or worse. That comparison flips depending on the weighting.</p>
 
-    <figure class="article-figure">
-      <img src="post-mssp-renewal-4.png" alt="Whole-program savings bridge from PY 2024 to PY 2025, $6.61B to $7.42B" loading="lazy" />
-      <figcaption>Whole-program bridge, $6.61B to $7.42B. Read the two benchmark bars together: the &quot;benchmark resets and changes&quot; bar and the -$951.7M &quot;annual update&quot; bar net to +$5.98B, against -$5.58B from the spending steps combined.<span class="src">Source: MSSP ACO Explorer, Savings Bridge</span></figcaption>
-    </figure>
+    <p>Is this just regression to the mean? Renewers did start from a higher savings rate (5.31% vs 4.53%). But compared with mid-agreement ACOs that had the same PY 2024 savings rate, renewers still fell about 1.2 to 1.7 points further. And the gap grows with how much an ACO had been saving: renewers above 8% fell 3.3 points, while mid-agreement ACOs above 8% rose 1.2.</p>
+
+    <p>Renewers aren't a random group. Of the 162 ACOs whose agreements ended in December 2024, the 129 that renewed had been saving 5.91% of benchmark, with 82% earning. The 33 that left had been saving 4.19%, with 58% earning. The renewal group is the program's stronger savers, which is exactly who the ratchet hits hardest.</p>
 
     <figure class="article-figure">
+      <img src="post-mssp-renewal-4.png" alt="Renewers versus mid-agreement ACOs, PY 2024 to PY 2025: renewers' savings rate 5.31% to 4.27%, mid-agreement 4.53% to 5.38%; program savings -$320M versus +$1.16B" loading="lazy" />
+      <figcaption>Savings rate and program savings, PY 2024 to PY 2025, for the 172 continuing ACOs that started a new agreement versus the 247 mid-agreement ACOs. 108 of 172 renewers (63%) saw their rate fall, against 36% of mid-agreement ACOs. Renewers saw $320M less in program savings, most of it in a handful of large ACOs.<span class="src">Source: TRYNYTY analysis of CMS Shared Savings Program public use files, PY 2024 (revised) and PY 2025.</span></figcaption>
+    </figure>
+
+    <figure class="article-figure article-figure--narrow">
       <img src="post-mssp-renewal-5.png" alt="Who was in the PY 2024 and PY 2025 results: 419 continuing ACOs, 172 of which started a new agreement" loading="lazy" />
-      <figcaption>419 continuing ACOs, 172 of which started a new agreement. A reset happens when an ACO starts a new agreement and its benchmark is rebased to recent spending.<span class="src">Source: MSSP ACO Explorer, Savings Bridge</span></figcaption>
+      <figcaption>419 continuing ACOs, 172 of which started a new agreement. A reset happens when an ACO starts a new agreement and its benchmark is rebased to recent spending.<span class="src">Source: MSSP ACO Explorer: Savings Bridge</span></figcaption>
     </figure>
 
     <h2 id="part3"><span class="part-label">Part Three</span><br/>The mechanism: the rebasing ratchet, in the CMS fields</h2>
@@ -189,10 +209,15 @@
       <li><strong>The cushion.</strong> When their benchmarks were rebased, the renewing ACOs' new historical benchmark, before adjustments, landed within 0.4% of what they had actually spent in 2024. The year before, their benchmark had been 5.6% above their spending.</li>
       <li><strong>The reset.</strong> Rebasing took about $2.63B out of those ACOs' benchmarks.</li>
       <li><strong>The give-back.</strong> The prior-savings, regional and population adjustments put back about $1.45B. All in, the renewers kept 58% of their cushion.</li>
-      <li><strong>The rest.</strong> The annual update and risk adjustment added about $3.19B, and higher spending took about $2.45B back. Net: -$319.7M.</li>
+      <li><strong>The rest.</strong> The annual update and risk adjustment added about $3.19B, higher spending per person took about $2.45B back, and enrollment growth added about $0.13B. Net: -$319.7M.</li>
     </ul>
 
-    <p>The prior savings adjustment works as designed. 153 renewers were eligible for it, and it applied for 60 of them (the rest got a larger regional adjustment). For the 60 renewing ACOs whose prior-savings adjustment applied, the savings rate fell from 6.04% to 4.19%. They kept about half their cushion, which is what the rule's 50% scaling factor implies. CMS has raised that factor to 75% for agreements that start in 2027 (CY 2027 Physician Fee Schedule final rule). The 2025 renewers keep the 50% factor for their whole agreement.</p>
+    <figure class="article-figure">
+      <img src="post-mssp-renewal-6.png" alt="Program savings for the 172 renewers, PY 2024 to PY 2025: $2.70B, reset -$2.63B, adjustments +$1.45B, annual update and risk +$3.19B, higher spending -$2.45B, enrollment +$0.13B, $2.38B" loading="lazy" />
+      <figcaption>Program savings for the 172 continuing ACOs that started a new agreement, PY 2024 to PY 2025. Net: $320M less in program savings. The enrollment step (+$0.13B) is included so the parts sum to the net.<span class="src">Source: TRYNYTY analysis of CMS Shared Savings Program public use files, PY 2024 (revised) and PY 2025.</span></figcaption>
+    </figure>
+
+    <p>The prior savings adjustment works as designed. 153 renewers were eligible for it, and it applied for 60 of them (all but one of the rest got a larger regional adjustment). For the 60 renewing ACOs whose prior-savings adjustment applied, the savings rate fell from 6.04% to 4.19%. They kept about half their cushion, which is what the rule's 50% scaling factor implies. CMS has raised that factor to 75% for agreements that start in 2027 (CY 2027 Physician Fee Schedule final rule). The 2025 renewers keep the 50% factor unless they start a new agreement early.</p>
 
     <p>CMS isn't hiding the issue. When it created the adjustment, CMS said it would "limit the negative ratchet effects of benchmark rebasing." In the CY 2027 rule finalized in November, it describes its changes as "mitigating selection issues and benchmark rebasing concerns."</p>
 
@@ -204,7 +229,7 @@
 
     <p>Yes. Renewers in 2022 and 2024 still improved in their first year, though the 2024 group lagged everyone else by 0.61 points. 2025 is the first renewal wave since at least 2019 whose savings rate actually fell.</p>
 
-    <p>The difference is degree. The 2025 wave went in with the biggest cushion (5.6%, vs 2.8% for 2022 and 3.8% for 2024) and kept the smallest share of it (58%, vs 71% and 61%). Earlier waves rebuilt over their agreements. That's suggestive, not proof: some ACOs left along the way, and the rules have changed since.</p>
+    <p>The difference is degree. The 2025 wave went in with the biggest cushion (5.6%, vs 2.8% for 2022 and 3.8% for 2024) and kept the smallest share of it (58%, vs 71% and 61%). Earlier waves rebuilt over their agreements. That's suggestive, not proof: some ACOs left along the way, and the rules have changed since. We don&#8217;t yet know how the 2025 renewers do in year two; PY 2026 results arrive in late 2027.</p>
 
     <h2 id="part5"><span class="part-label">Part Five</span><br/>If your renewal is coming up</h2>
 
@@ -226,11 +251,11 @@
       </ul>
     </div>
 
-    <p>Explore every ACO's results: <a href="https://mssppuf.trynytyhealth.com" target="_blank" class="explorer-launch" data-explorer="mssp">mssppuf.trynytyhealth.com</a></p>
+    <p><strong>Look up your ACO in the <a href="https://mssppuf.trynytyhealth.com/#bridge" target="_blank" class="explorer-launch" data-explorer="mssp">MSSP ACO Explorer</a>.</strong> Open Savings Bridge, set PY 2024 to PY 2025, and read "Benchmark reset (new agreement)" next to "Benchmark annual update."</p>
 
     <div class="callout-box method-box">
       <h4>Sources and methodology</h4>
-      <p>CMS Shared Savings Program Performance Year Financial and Quality Results public use files, PY 2013 to PY 2025 (PY 2024 revised file of July 2026; PY 2025 results reported November 17, 2026, public use file posted December 2, 2026). Savings = total benchmark minus total expenditures. Per capita figures use assigned-beneficiary person-years. Program headline totals follow CMS's published basis; ACO-level and group earned-savings sums use the FLEX field for PC Flex ACOs, which adds about $7M in PY 2025. Entry-class totals in Part One are actual-period dollars as CMS reports them; the explorer's Class of table annualizes the 2013 and 2019 partial periods, so its 2019 to 2025 classes total about +$857M rather than +$784M. "Renewers" are continuing ACOs whose current agreement started in 2025. The benchmark decomposition uses the PUF historical benchmark, applied adjustment and updated benchmark fields at fixed PY 2025 person-years, so its dollar steps are approximate and reconcile within $0.3M. Renewal-wave comparisons cover 2019 to 2025 and include ACOs that later left. Rules: 42 CFR part 425; CY 2023 Physician Fee Schedule final rule (ACPT); CY 2027 Physician Fee Schedule final rule (CMS-1848-F, published November 9, 2026). Group figures are TRYNYTY analysis of the CMS files. Nothing here is causal beyond the published benchmark arithmetic.</p>
+      <p>CMS Shared Savings Program Performance Year Financial and Quality Results public use files, PY 2013 to PY 2025 (PY 2024 revised file of July 2026; PY 2025 results reported November 17, 2026, public use file posted December 2, 2026). Savings = total benchmark minus total expenditures. Per capita figures use assigned-beneficiary person-years. Program headline totals follow CMS's published basis; ACO-level and group earned-savings sums use the FLEX field for PC Flex ACOs, which adds about $7M in PY 2025. Entry-class totals in Part One are actual-period dollars as CMS reports them; the explorer's Class of table annualizes the 2013 and 2019 partial periods, so its 2019 to 2025 classes total about +$857M rather than +$784M. "Renewers" are continuing ACOs whose current agreement started in 2025. The benchmark decomposition uses the PUF historical benchmark, applied adjustment and updated benchmark fields at fixed PY 2025 person-years, plus an enrollment step that values each ACO's change in person-years at its PY 2024 savings per person-year; the steps sum to the net. The same-rate comparison in Part Two regresses each continuing ACO's change in savings rate on renewal status and its PY 2024 rate, and also compares renewers with mid-agreement ACOs in matched bands of PY 2024 rate. Our program savings rate is 4.73% in both PY 2024 and PY 2025. Renewal-wave comparisons cover 2019 to 2025 and include ACOs that later left. Rules: 42 CFR part 425; CY 2023 Physician Fee Schedule final rule (ACPT); CY 2027 Physician Fee Schedule final rule (CMS-1848-F, published November 9, 2026). Group figures are TRYNYTY analysis of the CMS files. Nothing here is causal beyond the published benchmark arithmetic.</p>
     </div>
 
   </div>
@@ -240,7 +265,7 @@
       <img src="headshot.jpg" alt="Andrew Smithson" style="width:56px;height:56px;border-radius:50%;object-fit:cover;border:2px solid rgba(32,178,170,0.3);flex-shrink:0;" />
       <div>
         <div class="author-name">Andrew Smithson</div>
-        <div class="author-bio">Co-Founder, TRYNYTY health:enablement. 15+ years in value-based care strategy, financial analytics, and managed care consulting across health plans, health systems, ACOs, and IPAs.</div>
+        <div class="author-bio">Founder, TRYNYTY health:enablement. 15+ years in value-based care strategy, financial analytics, and managed care consulting across health plans, health systems, ACOs, and IPAs.</div>
       </div>
     </div>
   </div>
@@ -248,8 +273,8 @@
   <div class="article-nav">
     <a href="blog.html" class="btn btn-ghost">← Back to Insights</a>
     <div style="display:flex;gap:12px;flex-wrap:wrap;">
-      <a href="https://mssppuf.trynytyhealth.com" target="_blank" class="btn btn-ghost explorer-launch" data-explorer="mssp">Explore the Data →</a>
-      <a href="contact.html" class="btn btn-primary">Discuss with Our Team →</a>
+      <a href="contact.html" class="btn btn-ghost">Discuss with Our Team →</a>
+      <a href="https://mssppuf.trynytyhealth.com/#bridge" target="_blank" class="btn btn-primary explorer-launch" data-explorer="mssp">Look up your ACO →</a>
     </div>
   </div>
 
