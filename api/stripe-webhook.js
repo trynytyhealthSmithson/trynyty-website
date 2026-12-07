@@ -22,6 +22,17 @@ async function endReplacedPlans(session) {
   }
 }
 
+// Keep a record of the buyer's agreement to the Terms and renewal terms on the subscription.
+async function recordConsent(session) {
+  const subId = typeof session.subscription === 'string' ? session.subscription : session.subscription && session.subscription.id;
+  if (!subId) return;
+  const accepted = session.consent && session.consent.terms_of_service === 'accepted';
+  await getStripe().subscriptions.update(subId, { metadata: {
+    terms_accepted_at: new Date((session.created || Date.now() / 1000) * 1000).toISOString(),
+    terms_consent: accepted ? 'checkbox' : 'disclosure',
+  } });
+}
+
 async function setUpTeam(session) {
   const s = getStripe(); const clerk = getClerk();
   const subId = typeof session.subscription === 'string' ? session.subscription : session.subscription && session.subscription.id;
@@ -57,7 +68,7 @@ module.exports = async (req, res) => {
   }
   try {
     const obj = event.data.object;
-    if (event.type === 'checkout.session.completed') { await setUpTeam(obj); await endReplacedPlans(obj); }
+    if (event.type === 'checkout.session.completed') { await recordConsent(obj); await setUpTeam(obj); await endReplacedPlans(obj); }
     const customer = typeof obj.customer === 'string' ? obj.customer : obj.customer && obj.customer.id;
     const relevant = ['checkout.session.completed', 'invoice.paid', 'invoice.payment_failed',
       'customer.subscription.created', 'customer.subscription.updated', 'customer.subscription.deleted'];

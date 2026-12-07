@@ -72,7 +72,7 @@ async function ensurePortal(returnUrl, kind = 'manage') {
   const list = await s.billingPortal.configurations.list({ active: true, limit: 50 });
   const tag = kind === 'manage' ? 'trynyty' : `trynyty-${kind}`;
   const mine = list.data.find(c => c.metadata && c.metadata.app === tag);
-  const params = { features, business_profile: { headline: 'TRYNYTY health:enablement: manage your subscription' }, default_return_url: returnUrl };
+  const params = { features, business_profile: { headline: 'TRYNYTY health:enablement: manage your subscription', terms_of_service_url: 'https://www.trynytyhealth.com/terms', privacy_policy_url: 'https://www.trynytyhealth.com/privacy' }, default_return_url: returnUrl };
   const cfg = mine ? await s.billingPortal.configurations.update(mine.id, params)
     : await s.billingPortal.configurations.create({ ...params, name: `TRYNYTY ${kind}`, metadata: { app: tag } });
   return (portalConfigs[kind] = cfg.id);
