@@ -12,7 +12,7 @@ async function sentFeedback(email) {
   if (!dbUrl() || !email) return false;
   const sql = neon(dbUrl());
   try { await sql`ALTER TABLE beta_submissions ADD COLUMN IF NOT EXISTS verified_email text`; } catch (e) { /* read-only is fine */ }
-  const until = process.env.BETA_FEEDBACK_UNTIL || '2999-12-31';   // set when the beta testing period ends
+  const until = process.env.BETA_FEEDBACK_UNTIL || '2026-12-27';   // last day of beta feedback (an env var overrides)
   const e = email.toLowerCase();
   const rows = await sql`SELECT 1 FROM beta_submissions
     WHERE (lower(email) = ${e} OR verified_email = ${e})

@@ -1,7 +1,7 @@
 // Start a Stripe Checkout for a plan. Body: { tool: 'ma'|'hospital'|'physician'|'all', seats: 1|5 }.
 // The buyer must be signed in (Clerk session token in the Authorization header).
 const { enabled, getStripe, getClerk, siteUrl, sessionOf, ensureCatalog, ensurePortal, send } = require('./_lib/clients');
-const TERMS_VERSION = '2026-12-10';   // effective date of terms.html; change both together
+const TERMS_VERSION = '2026-12-28';   // effective date of terms.html; change both together
 const { PLANS, planKey, planOfSub, covers, BETA_COUPON, isWorkEmail } = require('./_lib/plans');
 const { betaStatus } = require('./_lib/beta');
 

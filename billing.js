@@ -53,7 +53,7 @@
   async function buy(tool, seats, status) {
     const say = t => { if (status) status.textContent = t; };
     const clerk = await boot();
-    if (!clerk) return say('Checkout opens in December.');
+    if (!clerk) return say('Checkout opens December 28.');
     if (!clerk.user) {
       const back = new URL(window.location.href); back.searchParams.set('buy', `${tool}:${seats}`); back.hash = 'plans';
       return clerk.redirectToSignIn({ signInForceRedirectUrl: back.href, signUpForceRedirectUrl: back.href });
