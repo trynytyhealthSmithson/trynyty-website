@@ -1,6 +1,7 @@
 // Start a Stripe Checkout for a plan. Body: { tool: 'ma'|'hospital'|'physician'|'all', seats: 1|5 }.
 // The buyer must be signed in (Clerk session token in the Authorization header).
 const { enabled, getStripe, getClerk, siteUrl, sessionOf, ensureCatalog, ensurePortal, send } = require('./_lib/clients');
+const TERMS_VERSION = '2026-12-28';   // effective date of terms.html; change both together
 const { PLANS, planKey, planOfSub, covers, BETA_COUPON, isWorkEmail } = require('./_lib/plans');
 const { betaStatus } = require('./_lib/beta');
 
@@ -110,7 +111,7 @@ module.exports = async (req, res) => {
     let teamCredit = null;
     const personal = (user.privateMetadata || {}).stripe_customer;
     if (plan.seats > 1 && personal) teamCredit = await creditForTeam(s, personal, key);
-    const meta = { plan: key, tools: plan.tools.join(','), seats: String(plan.seats), owner_type: ownerType, owner_id: ownerId, buyer: user.id, beta: beta.apply || (teamCredit && teamCredit.beta) ? 'auto' : '', replaces: teamCredit ? teamCredit.replaces.join(',') : '' };
+    const meta = { plan: key, tools: plan.tools.join(','), seats: String(plan.seats), owner_type: ownerType, owner_id: ownerId, buyer: user.id, beta: beta.apply || (teamCredit && teamCredit.beta) ? 'auto' : '', replaces: teamCredit ? teamCredit.replaces.join(',') : '', terms_version: TERMS_VERSION };
     const site = siteUrl(req);
     const params = {
       mode: 'subscription',
@@ -132,7 +133,24 @@ module.exports = async (req, res) => {
     if (ownerType === 'pending_org') {
       params.custom_fields = [{ key: 'team_name', type: 'text', label: { type: 'custom', custom: 'Team or organization name' }, text: { maximum_length: 80 } }];
     }
-    const session = await s.checkout.sessions.create(params);
+    // Terms and automatic renewal consent: a required checkbox (needs the Terms URL set in Stripe's
+    // public business settings) plus the renewal terms above the Pay button.
+    params.consent_collection = { terms_of_service: 'required' };
+    params.custom_text = {
+      terms_of_service_acceptance: { message: `I agree to the [Terms of Service](${site}/terms), including that this subscription renews automatically every year at the list price in effect at renewal until I cancel.` },
+      submit: { message: 'Renews automatically every year until you cancel. Cancel online any time from your TRYNYTY account page; access continues through the year you paid for. We email a reminder 30 to 45 days before each renewal.' },
+    };
+    let session;
+    try {
+      session = await s.checkout.sessions.create(params);
+    } catch (e) {
+      if (!/terms of service/i.test((e && e.message) || '')) throw e;
+      // The Terms URL is not set in this Stripe account yet: keep the disclosure, drop the checkbox.
+      console.warn('checkout: set the Terms of Service URL in Stripe settings to require the consent checkbox');
+      delete params.consent_collection;
+      params.custom_text = { submit: { message: `Renews automatically every year at the list price in effect at renewal until you cancel. Cancel online any time from your TRYNYTY account page. By subscribing you agree to the [Terms of Service](${site}/terms).` } };
+      session = await s.checkout.sessions.create(params);
+    }
     return send(res, 200, { url: session.url });
   } catch (e) {
     console.error('checkout', e && e.message);
