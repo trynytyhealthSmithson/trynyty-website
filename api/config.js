@@ -4,5 +4,6 @@ const { enabled, send } = require('./_lib/clients');
 
 module.exports = (req, res) => send(res, 200, {
   billing: enabled(),
-  publishableKey: enabled() ? process.env.CLERK_PUBLISHABLE_KEY || null : null,
+  // Only ever hand out a publishable key; a secret key pasted here by mistake must never reach the browser.
+  publishableKey: enabled() && /^pk_(live|test)_/.test(process.env.CLERK_PUBLISHABLE_KEY || '') ? process.env.CLERK_PUBLISHABLE_KEY : null,
 });
